@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #cf9aff, #95c0ff);
+  color: #fff;
+  padding: 4% 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.container h1 {
+  display: flex;
+  align-items: center;
+  font-size: 35px;
+  font-weight: 600;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.container h1 img {
+  width: 55px;
+}
+
+.container button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(#9418fd, #571094);
+  color: #fff;
+  font-size: 16px;
+  outline: 0;
+  border: 0;
+  border-radius: 40px;
+  padding: 14px 24px;
+  margin: 25px 0;
+  cursor: pointer;
+  gap: 8px;
+}
+
+.container button img {
+  width: 22px;
+}
+
+.notes-container {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.input-box {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  min-height: 150px;
+  background: #fff;
+  color: #333;
+  padding: 20px;
+  margin: 10px 0;
+  outline: none;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.input-box img {
+  width: 25px;
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .container {
+    padding: 6% 6%;
+  }
+
+  .container h1 {
+    font-size: 30px;
+  }
+
+  .input-box {
+    max-width: 100%;
+  }
+
+  .container button {
+    font-size: 15px;
+    padding: 12px 20px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .container {
+    align-items: center;
+    padding: 8% 5%;
+  }
+
+  .container h1 {
+    font-size: 26px;
+    justify-content: center;
+  }
+
+  .container h1 img {
+    width: 45px;
+  }
+
+  .container button {
+    width: 100%;
+    justify-content: center;
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .notes-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .input-box {
+    width: 100%;
+    font-size: 14px;
+    padding: 15px;
+    min-height: 120px;
+  }
+
+  .input-box img {
+    width: 22px;
+    bottom: 10px;
+    right: 10px;
+  }
+}
